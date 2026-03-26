@@ -2,7 +2,7 @@ import pandas as pd
 
 import numpy as np
 
-df = pd.read_csv(r"A:\ostad\_numpy yt\Employee salary dataset\employee_salary.csv")
+df = pd.read_csv(r"A:\Employee salary dataset\employee_salary.csv")
 
 print(df.head())
 
